@@ -1,0 +1,3 @@
+const detailDialog=document.querySelector('#eventDialog');
+const detailNodes=[...document.querySelectorAll('.event')];
+semanticCanvas.addEventListener('click',event=>{const node=event.target.closest('.event');if(!node)return;const item=events[detailNodes.indexOf(node)];if(!item)return;detailDialog.querySelector('#dialogDate').textContent=item.date;detailDialog.querySelector('#dialogType').textContent=item.type;detailDialog.querySelector('#dialogTitle').textContent=item.title;detailDialog.querySelector('#dialogCopy').textContent=item.copy;detailDialog.querySelector('#dialogWhy').textContent=item.why;detailDialog.querySelector('#wikiLink').href='https://en.wikipedia.org/wiki/'+item.wiki;if(!detailDialog.open)detailDialog.showModal()});
