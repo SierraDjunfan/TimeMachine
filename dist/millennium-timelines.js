@@ -154,6 +154,22 @@ timelines.military2000.events.push(scholar('27 Apr 2007','Cyber operations becom
 timelines.arts2000.events.push(scholar('16 Jan 2007','Streaming era','Internet delivery increasingly replaced scheduled broadcast and physical media for screen culture.','Streaming changed commissioning, global discovery and viewing habits over more than a decade.','Streaming_media'));
 timelines.arts2000.events.push(scholar('11 Mar 2020','Pandemic disruption of the arts','Closures halted live performance while creators and institutions experimented with online and hybrid forms.','The period exposed the precarity of cultural work and accelerated digital distribution.','Impact_of_the_COVID-19_pandemic_on_the_arts_and_cultural_heritage'));
 
+/* The original presidents deck ended at Clinton's first inauguration.  These
+   remain dots: each marks the constitutional transfer to a new administration. */
+Object.assign(timelines.presidents.events.find(event=>event.title==='Bill Clinton becomes president'),{
+  date:'20 Jan 1993',
+  copy:'Bill Clinton took office as the 42nd president of the United States.',
+  why:'The inauguration began the first Democratic administration since Jimmy Carter’s presidency.'
+});
+timelines.presidents.dates='1901–2025';
+timelines.presidents.events.push(
+  scholar('20 Jan 2001','George W. Bush becomes president','George W. Bush took office as the 43rd president after the 2000 election.','The transfer preceded a presidency reshaped by the attacks of 11 September 2001 and the subsequent wars in Afghanistan and Iraq.','George_W._Bush'),
+  scholar('20 Jan 2009','Barack Obama becomes president','Barack Obama took office as the 44th president amid the global financial crisis.','He became the first African American president and led an administration associated with health-care reform and the post-crisis recovery.','Barack_Obama'),
+  scholar('20 Jan 2017','Donald Trump becomes president','Donald Trump took office as the 45th president.','His first term intensified debates over immigration, trade, institutions and political polarisation.','Donald_Trump'),
+  scholar('20 Jan 2021','Joe Biden becomes president','Joe Biden took office as the 46th president while the United States was confronting COVID-19 and its economic consequences.','The administration’s early agenda centred on pandemic recovery, infrastructure and alliances.','Joe_Biden'),
+  scholar('20 Jan 2025','Donald Trump returns as president','Donald Trump was sworn in as the 47th president, beginning a non-consecutive second term.','The return made him the second US president, after Grover Cleveland, to serve non-consecutive terms.','Second_inauguration_of_Donald_Trump')
+);
+
 /* A concise popup should contain only sections that add explanatory value. */
 showDetail=function(node){
   const item=timelines[node.dataset.timeline].events.find(event=>event.title===node.dataset.title);
