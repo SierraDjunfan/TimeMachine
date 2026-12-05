@@ -1,0 +1,59 @@
+/* 1400s: the fifteenth century is presented as a connected world, not simply
+   a European prelude.  Long transformations use bars; dated encounters,
+   books, works and battles use dots. */
+const fifteenthPeriod=(date,endDate,title,what,why,wiki,options={})=>({...scholar(date,title,what,why,wiki,options),endDate});
+
+const fifteenthCenturyTimelines={
+  tech1400:curated('Technology in the 1400s','1400-1499','#a78bfa',[
+    fifteenthPeriod('1 Jan 1400','1 Jan 1500','Print, paper and oceanic navigation accelerate','Paper-making, metalworking, ship design, instruments and practical knowledge travelled through workshops, ports and scholarly networks across Eurasia and Africa.','These technologies did not create a single story of progress; they changed who could move, communicate and exert power across long distances.','History_of_technology'),
+    scholar('1 Jan 1436',"Brunelleschi completes Florence's dome",'Filippo Brunelleschi completed the unprecedented masonry dome of Florence Cathedral without the traditional wooden centering.','Its design joined geometry, machinery and craft skill, becoming a landmark of Renaissance engineering and architectural ambition.','Dome_of_Florence_Cathedral'),
+    scholar('1 Jan 1455','Gutenberg Bible is completed','Johannes Gutenberg and his partners completed the 42-line Bible in Mainz, an early large-format European book printed with movable metal type.','Printing in Europe could now reproduce texts in far greater numbers and consistency, helping transform religious debate, scholarship and public communication.','Gutenberg_Bible',{turning:true}),
+    scholar('1 Jan 1488','Dias rounds the Cape of Good Hope','Bartolomeu Dias led the first known European expedition to round southern Africa and enter the Indian Ocean.','The voyage demonstrated a sea route from the Atlantic toward the Indian Ocean, opening a new phase of Portuguese commercial and military expansion.','Bartolomeu_Dias'),
+    scholar('20 May 1498','Vasco da Gama reaches Calicut',"Vasco da Gama's fleet arrived near Calicut, now Kozhikode, on India's Malabar Coast after sailing around Africa.",'The arrival connected Portuguese ships to already flourishing Indian Ocean trading worlds and soon ushered in coercive Portuguese intervention there.','Vasco_da_Gama')
+  ]),
+  industrial1400:curated('Industrial Advancements in the 1400s','1400-1499','#eab308',[
+    fifteenthPeriod('1 Jan 1400','1 Jan 1500','Urban workshops and large construction projects expand','Growing cities concentrated skilled labour in metalworking, textiles, building, paper and book production; patrons and states could fund unusually complex projects.','The period shows that industrial change begins with organisation, skills, finance and energy as well as with later machines.','Craft_production'),
+    scholar('1 Jan 1436',"Brunelleschi completes Florence's dome",'The cathedral dome relied on innovative hoists, cranes, brick patterns and carefully coordinated construction labour.','It reveals how large building sites could function as laboratories for mechanical design and the management of specialised workers.','Dome_of_Florence_Cathedral'),
+    scholar('1 Jan 1455','Gutenberg Bible is completed',"Gutenberg's workshop combined metal casting, ink, presses, paper and painstaking typesetting to produce a major printed book.",'The printing shop was a new kind of coordinated production system: capital-intensive, technical and capable of multiplying the work of scribes.','Gutenberg_Bible'),
+    scholar('1 Jan 1474','Venice issues a patent statute','The Venetian Republic offered time-limited protection to makers who disclosed novel devices in the city.','It is an early example of a state using law to encourage technical disclosure and investment, rather than keeping know-how solely inside a workshop.','History_of_patent_law'),
+    scholar('1 Jan 1494','Pacioli prints double-entry bookkeeping','Luca Pacioli\'s Summa de arithmetica included a printed explanation of double-entry bookkeeping already used by Italian merchants.','Making accounting methods portable and teachable helped merchants coordinate credit, partnerships and far-flung commercial activity.','Summa_de_arithmetica')
+  ]),
+  economy1400:curated('Global Economy 1400s','1400-1499','#06b6d4',[
+    scholar('11 Jul 1405',"Zheng He's voyages begin",'Admiral Zheng He departed on the first Ming treasure voyage, a major state-sponsored expedition through Southeast Asia and the Indian Ocean.','The voyages demonstrate the scale of Asian maritime networks before European oceanic dominance and the role of diplomacy, tribute and trade within them.','Zheng_He'),
+    scholar('29 May 1453','Constantinople falls to the Ottomans','Ottoman forces captured Constantinople, ending the Byzantine Empire and making the city an Ottoman capital.','The conquest changed the political geography of the eastern Mediterranean; trade continued, but states and merchants navigated a new balance of power.','Fall_of_Constantinople',{turning:true}),
+    scholar('12 Oct 1492','Columbus reaches the Caribbean','Christopher Columbus made landfall in the Caribbean, entering islands already inhabited by Taino peoples.','The encounter began sustained European invasion and colonisation in the Americas, with catastrophic consequences for Indigenous communities and far-reaching global exchanges.','Christopher_Columbus'),
+    scholar('7 Jun 1494','Treaty of Tordesillas divides claimed spheres','Castile and Portugal agreed to a papal-brokered line allocating claimed non-European lands between them.','The treaty reveals how Iberian powers tried to turn oceanic exploration into exclusive imperial rights while ignoring the sovereignty of peoples already living there.','Treaty_of_Tordesillas'),
+    scholar('20 May 1498','Vasco da Gama reaches Calicut','Da Gama reached an established trading city on the Malabar Coast, seeking a direct Portuguese route to Asian markets.','His arrival marked the start of Portugal\'s armed bid to redirect Indian Ocean commerce, not the beginning of trade in the region.','Vasco_da_Gama',{turning:true})
+  ]),
+  military1400:curated('Military Technology 1400s','1400-1499','#ef4444',[
+    fifteenthPeriod('1 Jan 1400','1 Jan 1500','Gunpowder artillery reshapes sieges','Cannon, powder production, specialist founders and new defensive designs gradually changed the relationship between fortifications, armies and states.','Artillery did not instantly replace older weapons, but it made warfare more expensive, technical and dependent on logistics and organised government.','Gunpowder_artillery'),
+    scholar('25 Oct 1415','Battle of Agincourt',"Henry V of England defeated a much larger French force during the Hundred Years' War.",'The battle became famous for English longbowmen and defensive positioning, while also showing how mud, terrain and command could shape outcomes.','Battle_of_Agincourt'),
+    scholar('29 May 1453','Ottomans capture Constantinople',"Mehmed II's Ottoman army captured Constantinople after a prolonged siege in which heavy bombards helped breach the city's defences.",'The siege is a potent example of gunpowder artillery\'s growing power, though the result also depended on blockade, strategy, manpower and politics.','Fall_of_Constantinople',{turning:true}),
+    scholar('5 Jan 1477','Battle of Nancy ends Burgundian expansion','Swiss and Lorraine forces defeated Charles the Bold of Burgundy outside Nancy.','The battle underscores the value of disciplined infantry and the vulnerability of even wealthy dynastic states in a changing military landscape.','Battle_of_Nancy'),
+    scholar('1 Sep 1494','Italian Wars begin','Charles VIII of France invaded Italy, beginning decades of conflict among European powers in the peninsula.','The wars became a testing ground for mobile field artillery, fortified cities, mercenary armies and the diplomatic rivalries of early modern Europe.','Italian_Wars')
+  ]),
+  arts1400:curated('The Arts 1400s','1400-1499','#ec4899',[
+    fifteenthPeriod('1 Jan 1400','1 Jan 1500','Early Renaissance art takes shape','Artists and patrons in Italian cities, alongside many distinct traditions across Africa, Asia, the Islamic world and Europe, reworked materials, space, devotion and classical learning.','Renaissance is a useful but regional label: this deck uses it to illuminate one influential movement without treating it as the whole century\'s art.','Renaissance'),
+    scholar('1 Jan 1403','Ghiberti wins the Baptistery doors commission','Lorenzo Ghiberti won Florence\'s competition to make bronze doors for the Baptistery of San Giovanni.','His long-running workshop became a school for artists and a vivid example of how civic commissions, craft and artistic innovation reinforced one another.','Gates_of_Paradise'),
+    scholar('1 Jan 1427','Masaccio paints the Holy Trinity','Masaccio\'s fresco in Santa Maria Novella used a convincing architectural space and human scale to stage a devotional scene.','It became a landmark for the use of linear perspective and helped define an influential new naturalism in Florentine painting.','Holy_Trinity_(Masaccio)'),
+    scholar('1 Jan 1435','Alberti writes On Painting','Leon Battista Alberti\'s Della pittura set out a theory of painting, perspective and the status of the artist.','The treatise turned workshop knowledge into a shareable intellectual programme and helped raise painting\'s claim to be a learned art.','Della_pittura'),
+    scholar('1 Jan 1485','Botticelli paints The Birth of Venus','Sandro Botticelli created his mythological image of Venus for the Medici cultural world in Florence.','Its classical subject and lyrical line exemplify the renewed use of ancient stories within elite Renaissance patronage.','The_Birth_of_Venus')
+  ]),
+  inventions1400:curated('Important Inventions 1400s','1400-1499','#8b5cf6',[
+    scholar('1 Jan 1436',"Brunelleschi completes Florence's dome",'The dome\'s construction used purpose-built lifting machinery and a self-supporting masonry design at extraordinary scale.','It is a reminder that invention often means adapting materials, tools and organisation to solve a specific hard problem.','Dome_of_Florence_Cathedral'),
+    scholar('1 Jan 1455','Gutenberg Bible is completed','The Mainz Bible showcased a European system of reusable metal type, oil-based ink, a press and skilled composition.','Movable type had earlier histories in East Asia; Gutenberg\'s system was transformative because it made printing commercially scalable in Europe.','Gutenberg_Bible',{turning:true}),
+    scholar('1 Jan 1474','Venice issues a patent statute','Venice formalised limited protection for disclosed new devices made within the republic.','The rule connected inventive work with public disclosure, investment and legal recognition, elements still central to patent systems.','History_of_patent_law'),
+    scholar('1 Jan 1488','Dias rounds the Cape of Good Hope','Dias\'s expedition relied on evolving Atlantic ship design, navigational practice and ocean-wind knowledge.','The achievement expanded European maritime reach while setting the stage for violent competition over routes and ports.','Bartolomeu_Dias'),
+    scholar('1 Jan 1494','Pacioli prints double-entry bookkeeping','Pacioli used print to circulate a systematic account of bookkeeping techniques developed by merchants.','It made a powerful information technology for tracking debts, assets and partnerships more widely accessible.','Summa_de_arithmetica')
+  ])
+};
+
+Object.assign(timelines,fifteenthCenturyTimelines);
+Object.entries(fifteenthCenturyTimelines).forEach(([id,timeline])=>{
+  const card=document.createElement('button');
+  card.className='timeline-card';
+  card.dataset.timeline=id;
+  card.innerHTML=`<span>${timeline.name}</span><small>${timeline.dates}</small>`;
+  card.onclick=()=>openTimeline(id);
+  document.querySelector('.library-grid').appendChild(card);
+});
