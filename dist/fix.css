@@ -1,0 +1,1 @@
+.selector[hidden],.timeline-screen[hidden]{display:none!important}.period-card{color:#e7edf5}.event.single:before{bottom:calc(-1 * var(--connector) + 1px)}.event.single:after{bottom:calc(-1 * var(--connector) + 6px);height:calc(var(--connector) - 6px)}
