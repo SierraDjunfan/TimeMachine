@@ -1,6 +1,9 @@
 /* Built-in era decks live in folders.  User-created decks deliberately remain
    ungrouped, so a person can always find their own material at the library root. */
 const eraFolders={
+  '1100s':['tech1100','industrial1100','economy1100','military1100','arts1100','inventions1100'],
+  '1200s':['tech1200','industrial1200','economy1200','military1200','arts1200','inventions1200'],
+  '1300s':['tech1300','industrial1300','economy1300','military1300','arts1300','inventions1300'],
   '1400s':['tech1400','industrial1400','economy1400','military1400','arts1400','inventions1400'],
   '1500s':['tech1500','industrial1500','economy1500','military1500','arts1500','inventions1500'],
   '1600s':['tech1600','industrial1600','economy1600','military1600','arts1600','inventions1600'],
