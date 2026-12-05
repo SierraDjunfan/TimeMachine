@@ -1,0 +1,46 @@
+/* Built-in era decks live in folders.  User-created decks deliberately remain
+   ungrouped, so a person can always find their own material at the library root. */
+const eraFolders={
+  '1800s':['tech1800','presidents1800','industrial1800','economy1800','military1800','arts1800','inventions1800'],
+  '1900s':['wwi','wwii','tech','presidents','industrial','economy','military','arts','inventions'],
+  '2000s':['tech2000','auspm','nzpm','industrial2000','economy2000','military2000','arts2000','inventions2000']
+};
+const folderGrid=document.querySelector('.library-grid');
+const timelineFolder=new Map(Object.entries(eraFolders).flatMap(([folder,ids])=>ids.map(id=>[id,folder])));
+let openEraFolder=null;
+const folderCards=[];
+
+function renderEraFolder(folder=null){
+  openEraFolder=folder;
+  [...folderGrid.children].forEach(card=>{
+    if(!card.classList.contains('timeline-card'))return;
+    if(card.classList.contains('era-folder-card')){card.hidden=Boolean(folder);return}
+    if(card.classList.contains('era-folder-back')){card.hidden=!folder;return}
+    const cardFolder=timelineFolder.get(card.dataset.timeline);
+    card.hidden=folder?cardFolder!==folder:Boolean(cardFolder);
+  });
+}
+
+const rootCard=document.createElement('button');
+rootCard.type='button';
+rootCard.className='timeline-card era-folder-back';
+rootCard.innerHTML='<span>Library</span>';
+rootCard.onclick=()=>renderEraFolder();
+folderGrid.prepend(rootCard);
+
+Object.keys(eraFolders).reverse().forEach(folder=>{
+  const card=document.createElement('button');
+  card.type='button';
+  card.className='timeline-card era-folder-card';
+  card.dataset.folder=folder;
+  card.innerHTML=`<span>${folder}</span>`;
+  card.onclick=()=>renderEraFolder(folder);
+  folderGrid.prepend(card);
+  folderCards.push(card);
+});
+
+const priorBackHandler=document.querySelector('#back').onclick;
+document.querySelector('#back').onclick=()=>{priorBackHandler?.();renderEraFolder()};
+new MutationObserver(()=>renderEraFolder(openEraFolder)).observe(folderGrid,{childList:true});
+window.renderEraFolder=renderEraFolder;
+renderEraFolder();
