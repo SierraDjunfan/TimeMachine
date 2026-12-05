@@ -207,7 +207,23 @@ const eventLocations={
   'Haitian Revolution begins':{name:'Haiti',query:'Haiti'},
   'Battle of Valmy preserves the French Revolution':{name:'Valmy, France',query:'Valmy, France'},
   'George Washington becomes president':{name:'Federal Hall, New York',query:'Federal Hall, New York, New York'},
-  'John Adams becomes president':{name:'Philadelphia, Pennsylvania',query:'Philadelphia, Pennsylvania'}
+  'John Adams becomes president':{name:'Philadelphia, Pennsylvania',query:'Philadelphia, Pennsylvania'},
+  'Rome invades Britain':{name:'Richborough Roman Fort, England',query:'Richborough Roman Fort, Sandwich, United Kingdom'},
+  'Buddhist image-making flourishes in Gandhara':{name:'Taxila, Pakistan',query:'Taxila, Pakistan'},
+  'Colosseum opens in Rome':{name:'Colosseum, Rome',query:'Colosseum, Rome, Italy'},
+  'Trung sisters lead a revolt in Vietnam':{name:'Me Linh, Vietnam',query:'Me Linh, Hanoi, Vietnam'},
+  'Germanic coalition defeats Rome at Teutoburg':{name:'Kalkriese, Germany',query:'Kalkriese, Bramsche, Germany'},
+  'First Jewish-Roman War begins':{name:'Jerusalem',query:'Jerusalem'},
+  'Vesuvius buries Pompeii':{name:'Pompeii, Italy',query:'Pompeii Archaeological Park, Italy'},
+  'Cai Lun improves paper-making':{name:'Luoyang, China',query:'Luoyang, Henan, China'},
+  'Zhang Heng presents a seismoscope':{name:'Luoyang, China',query:'Luoyang, Henan, China'},
+  'Ptolemy synthesises ancient geography':{name:'Alexandria, Egypt',query:'Alexandria, Egypt'},
+  "Trajan's Column is dedicated":{name:"Trajan's Column, Rome",query:"Trajan's Column, Rome, Italy"},
+  'Roman Empire reaches its greatest territorial extent':{name:'Rome, Italy',query:'Rome, Italy'},
+  'Han record describes envoys from Da Qin':{name:'Luoyang, China',query:'Luoyang, Henan, China'},
+  'Bar Kokhba revolt begins':{name:'Judaea',query:'Judaea, Israel'},
+  'Marcomannic Wars begin':{name:'Danube frontier',query:'Vienna, Austria'},
+  'Kanishka patronises Buddhist culture':{name:'Peshawar, Pakistan',query:'Peshawar, Pakistan'}
 };
 
 const baseDetailWithLocation=showDetail;
