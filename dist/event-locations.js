@@ -230,8 +230,13 @@ const baseDetailWithLocation=showDetail;
 showDetail=function(node){
   baseDetailWithLocation(node);
   const item=timelines[node.dataset.timeline]?.events.find(event=>event.title===node.dataset.title);
-  const location=item?.location||eventLocations[item?.title];
-  if(!item||!location)return;
+  if(!item)return;
+  if(item.termEnd){
+    const block=document.createElement('div'),heading=document.createElement('h3'),text=document.createElement('p');
+    block.className='detail-block detail-term-end';heading.textContent=item.termEndLabel||'Term ended';text.textContent=item.termEnd;block.append(heading,text);document.querySelector('#dBlocks').prepend(block);
+  }
+  const location=item.location||eventLocations[item.title];
+  if(!location)return;
   const block=document.createElement('div'),heading=document.createElement('h3'),link=document.createElement('a');
   block.className='detail-block detail-location';heading.textContent='Location';link.className='location-link';link.target='_blank';link.rel='noopener';link.href=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location.query)}`;link.textContent=location.name;block.append(heading,link);document.querySelector('#dBlocks').appendChild(block);
 };

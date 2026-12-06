@@ -20,7 +20,7 @@ const eraFolders={
   '1600s':['tech1600','industrial1600','economy1600','military1600','arts1600','inventions1600'],
   '1700s':['tech1700','presidents1700','industrial1700','economy1700','military1700','arts1700','inventions1700'],
   '1800s':['tech1800','presidents1800','industrial1800','economy1800','military1800','arts1800','inventions1800'],
-  '1900s':['wwi','wwii','tech','presidents','industrial','economy','military','arts','inventions'],
+  '1900s':['wwi','wwii','tech','industrial','economy','military','arts','inventions'],
   '2000s':['tech2000','auspm','nzpm','industrial2000','economy2000','military2000','arts2000','inventions2000']
 };
 const folderGrid=document.querySelector('.library-grid');
