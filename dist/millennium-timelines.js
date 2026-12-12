@@ -172,7 +172,7 @@ timelines.presidents.events.push(
 
 /* A concise popup should contain only sections that add explanatory value. */
 showDetail=function(node){
-  const item=timelines[node.dataset.timeline].events.find(event=>event.title===node.dataset.title);
+  const item=eventForNode(node);
   if(!item)return;
   const generic='It emerged from the political, scientific, cultural, or economic conditions of its time.';
   const blocks=item.details||[

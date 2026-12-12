@@ -100,3 +100,4 @@
 .range-line-tooltip strong,.range-line-tooltip span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .range-line-tooltip strong{font-weight:650}
 .range-line-tooltip span{margin-top:2px;color:#9eb5c9;font-size:.67rem}
+.learning-canvas{touch-action:none}
