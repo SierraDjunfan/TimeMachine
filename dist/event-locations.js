@@ -229,7 +229,7 @@ const eventLocations={
 const baseDetailWithLocation=showDetail;
 showDetail=function(node){
   baseDetailWithLocation(node);
-  const item=timelines[node.dataset.timeline]?.events.find(event=>event.title===node.dataset.title);
+  const item=eventForNode(node);
   if(!item)return;
   if(item.termEnd){
     const block=document.createElement('div'),heading=document.createElement('h3'),text=document.createElement('p');
